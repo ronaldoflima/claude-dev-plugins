@@ -1,0 +1,6 @@
+{
+  "name": "windows-abnt2-keys",
+  "version": "0.1.0",
+  "description": "Configura e valida ABNT2 em teclado ANSI no Windows, com camada opcional AutoHotkey v2 por aplicativo ou global com AltGr.",
+  "author": { "name": "Ronaldo Lima" }
+}
